@@ -1,2 +1,2 @@
-# sasaeru-pwa
+# sasae-ru
 アプリささエールのPWA化
